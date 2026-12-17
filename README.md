@@ -13,3 +13,5 @@ supersampling and downscaled to 1024x1024.
 Run `python3 main.py`; it writes `/output/entry.png` (and `preview.png`).
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e).
